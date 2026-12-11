@@ -1,0 +1,22 @@
+The World Bank. 2024. Building Data, Analytics and Evidence to Support Road
+Safety Policies in Kenya. Development Impact Group Policy Report. Washington,
+DC: World Bank. Licence: Creative Commons Attribution 3.0 IGO.
+https://creativecommons.org/licenses/by/3.0/igo/
+
+Source: https://documents1.worldbank.org/curated/en/099062824091529433/pdf/P158664-23856d49-c73f-416c-97c7-38b03280341f.pdf
+
+This is an adaptation of an original work by The World Bank. Views and opinions
+expressed in the adaptation are the sole responsibility of the author or authors
+of the adaptation and are not endorsed by The World Bank.
+
+Change made by challenge organisers: omitted the original cover (physical PDF
+page 1). The remaining physical pages 2-31 are retained in order with unchanged
+page text, dimensions, printed labels and appearance. No question answers were
+added to the document. PageMap.json maps excerpt indices to original indices.
+The original copyright page's cover-photo credit describes the omitted cover;
+that cover is not included. Cover-only image resources are absent from this PDF.
+
+This excerpt does not license underlying Twitter/X, Google, Mapbox, Uber, Waze
+or other raw datasets merely discussed in the report. Original acknowledgements,
+citations and any applicable source-specific rights remain in place. No official
+endorsement of this challenge is claimed.

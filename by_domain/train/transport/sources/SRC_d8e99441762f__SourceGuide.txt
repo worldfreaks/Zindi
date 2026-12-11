@@ -1,0 +1,14 @@
+Frozen UK bus-statistics workbooks
+Use the supplied ODS workbooks with their native sheets, headers, footnotes,
+periods and units. The miles and kilometre workbooks are alternative distance
+representations, not additional activity to add together. Current-price and
+constant-price series have different meanings. The quality-report HTML is an
+unchanged publisher-page snapshot; it is documentation, not another data table.
+Contains public sector information licensed under the Open Government Licence
+v3.0. Retain Department for Transport attribution and source-specific notices.
+
+Organiser-authored guide wording: CC BY 4.0. Original source rights remain separate.
+
+Numeric convention for this briefing
+Use the numbers as they are visibly formatted in the supplied workbooks, rather than extra decimal places stored inside their cells. Keep intermediate calculations unrounded. Report percentages and percentage-point changes to two decimal places unless the question specifies otherwise.
+The native ODS files retain their original stored values and formatting. This note does not modify the publisher data.

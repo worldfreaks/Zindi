@@ -1,0 +1,13 @@
+# Reading the Helsinki source projection
+
+This is a labelled SQLite projection of the AuthentiCity Helsinki CityGML/OpenStreetMap graph. It is not a new municipal survey. Original properties and graph endpoint IDs are preserved. The projection coverage is described in SourceProjection.json. Attributes cover all source Building and OsmFeature records; complete geometry branches are supplied only for the declared building subset and connected OSM objects. Missing exported geometry outside this subset is not evidence of absent real-world geometry.
+
+Read nodes(node_id, original_id, labels_json, properties_json), edges(edge_id, start_node_id, end_node_id, relationship_type, properties_json) and projection_metadata. The JSON columns are text: parse them with a JSON library or SQLite JSON functions. Some property values, such as other_tags, contain an additional JSON document as a string. Raw XML-valued properties remain strings. Exact label membership matters: Building, OsmBuilding and OsmFeature are different labels, and a node can have several labels. Do not use a substring match to count Building.
+
+Open the database read-only. Use outgoing edge endpoints to follow graph relationships; use distinct endpoints when counting objects. The schema does not make every join one-to-one. Source identity, match metadata, reported heights, envelope coordinates and construction/processing dates remain separate values. Missing properties are not zero or negative observations. OSM fee=no describes no fee, not live availability.
+
+Geometry follows labelled graph branches. For the declared subset, Building HAS_BOUNDARY links reach semantic boundary surfaces; LoD surface/member/polygon edges lead to GeometryPolygon nodes and exterior/interior GeometryRing nodes. A ring pos_list contains whitespace-separated x y z coordinates with srs_dimension=3. Keep surface type and LoD explicit to avoid counting the same building through several representations. Projected coordinates use EPSG:3879 metres; z is in metres. Keep original stored field values even if a requested calculation uses a different explicit definition.
+
+The source description distributes the fused OSM-containing graph under ODbL 1.0. Retain OpenStreetMap contributors, Helsinki Region Infoshare and AuthentiCity/HafenCity University attribution. Catalogue-level CC BY 4.0 is not a blanket replacement for the fused database terms. The source attribution, upstream licences and adaptation notice are supplied in Attribution.md. The database licence is https://opendatacommons.org/licenses/odbl/1-0/ . The projection_metadata keys beginning rights_ retain these notices inside the database.
+
+Source record: https://zenodo.org/records/21547211

@@ -1,0 +1,18 @@
+Historical Kenya road-safety report
+
+This is a labelled excerpt of The World Bank's 2024 policy report. The original
+cover is omitted; original physical pages 2-31 are retained in order. Page text,
+dimensions, printed page labels and appearance of those pages are unchanged.
+The copyright page is the first physical page of this excerpt. Its cover-photo
+credit refers to the omitted cover. No original source file has been overwritten.
+
+For evidence, state excerpt PDF page numbers. PageMap.json also maps original
+physical page numbers to excerpt page numbers. Printed page labels are a third
+numbering system and remain unchanged. Source figure captions, acknowledgements
+and rights notices are retained. The report is historical; do not treat its
+publication or download date as a current observation date.
+
+The report work is offered under CC BY 3.0 IGO. See Attribution.txt, the retained
+copyright page and https://creativecommons.org/licenses/by/3.0/igo/ . Reuse of
+this report does not grant a licence to raw third-party datasets discussed in it.
+Organiser-authored guide wording: CC BY 4.0; report rights remain separate.

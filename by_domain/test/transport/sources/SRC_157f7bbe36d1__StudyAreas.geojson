@@ -1,0 +1,299 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:27700"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "95c4250e-0f5e-451e-ae3b-43e00d23d466",
+      "properties": {
+        "name": "North quay study",
+        "scope": "Organiser-authored hypothetical analysis area; not an official parcel, road alignment or administrative boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              142265.3,
+              932726.1
+            ],
+            [
+              142616.2,
+              932717.7
+            ],
+            [
+              142685.4,
+              932908.6
+            ],
+            [
+              142412.7,
+              932961.2
+            ],
+            [
+              142254.1,
+              932865.5
+            ],
+            [
+              142265.3,
+              932726.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "34b39390-5589-4174-9cd2-af6fdd4d796e",
+      "properties": {
+        "name": "Eastern blocks study",
+        "scope": "Organiser-authored hypothetical analysis area; not an official parcel, road alignment or administrative boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              142614.8,
+              932631.3
+            ],
+            [
+              142953.1,
+              932604.6
+            ],
+            [
+              142985.9,
+              932834.2
+            ],
+            [
+              142893.6,
+              932947.1
+            ],
+            [
+              142688.4,
+              932904.3
+            ],
+            [
+              142614.8,
+              932631.3
+            ]
+          ],
+          [
+            [
+              142803.5,
+              932737.5
+            ],
+            [
+              142858.4,
+              932737.5
+            ],
+            [
+              142858.4,
+              932780.6
+            ],
+            [
+              142803.5,
+              932780.6
+            ],
+            [
+              142803.5,
+              932737.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "e40bb16a-6a8a-45f2-8c7e-9d232ba64f68",
+      "properties": {
+        "name": "Harbour-crossing study",
+        "scope": "Organiser-authored hypothetical analysis area; not an official parcel, road alignment or administrative boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              142118.7,
+              932398.6
+            ],
+            [
+              142501.9,
+              932392.4
+            ],
+            [
+              142693.6,
+              932503.1
+            ],
+            [
+              142606.8,
+              932632.7
+            ],
+            [
+              142210.2,
+              932665.6
+            ],
+            [
+              142118.7,
+              932398.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "f8cafa06-dcdc-4ea9-b4dc-db251172d11d",
+      "properties": {
+        "name": "Southern jetty study",
+        "scope": "Organiser-authored hypothetical analysis area; not an official parcel, road alignment or administrative boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              142420.8,
+              932045.4
+            ],
+            [
+              142869.7,
+              932057.6
+            ],
+            [
+              142932.2,
+              932218.4
+            ],
+            [
+              142746.9,
+              932294.2
+            ],
+            [
+              142541.4,
+              932232.6
+            ],
+            [
+              142420.8,
+              932045.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "d9e2f1c3-2f61-4fbe-9292-aea76f51db9c",
+      "properties": {
+        "name": "Inspection corridor",
+        "scope": "Organiser-authored hypothetical analysis area; not an official parcel, road alignment or administrative boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              142490.0204615231,
+              932837.8173531095
+            ],
+            [
+              142665.31198069282,
+              932807.5188189918
+            ],
+            [
+              142666.60721056265,
+              932807.2227059086
+            ],
+            [
+              142667.86332258454,
+              932806.7897094165
+            ],
+            [
+              142669.0658954604,
+              932806.2248007052
+            ],
+            [
+              142670.20112256985,
+              932805.5344654361
+            ],
+            [
+              142823.40112256983,
+              932700.7344654361
+            ],
+            [
+              142809.39887743015,
+              932680.2655345639
+            ],
+            [
+              142658.42740456233,
+              932783.5410590845
+            ],
+            [
+              142485.7880193072,
+              932813.3811810082
+            ],
+            [
+              142485.77105964848,
+              932813.3841245512
+            ],
+            [
+              142330.27105964848,
+              932840.4841245512
+            ],
+            [
+              142334.5289403515,
+              932864.9158754487
+            ],
+            [
+              142490.0204615231,
+              932837.8173531095
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "d07483f9-f50c-40ba-a795-fd69b7440af6",
+      "properties": {
+        "name": "Northern pocket study",
+        "scope": "Organiser-authored hypothetical analysis area; not an official parcel, road alignment or administrative boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              142039.4,
+              932798.2
+            ],
+            [
+              142190.7,
+              932821.6
+            ],
+            [
+              142250.9,
+              932963.2
+            ],
+            [
+              142102.8,
+              932985.3
+            ],
+            [
+              142026.5,
+              932913.4
+            ],
+            [
+              142039.4,
+              932798.2
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

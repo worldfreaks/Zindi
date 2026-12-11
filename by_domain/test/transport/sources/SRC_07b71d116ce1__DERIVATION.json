@@ -1,0 +1,45 @@
+{
+  "created_utc": "2026-11-03T08:48:58.014500+00:00",
+  "source_family_group": "esa-worldcover-sa-with-geoboundaries",
+  "warning": "Derived rectangular crops and a two-feature boundary subset, not changed publisher originals. No question answers are included in this public source manifest.",
+  "boundary_source": "geoBoundaries gbOpen ZAF ADM2, 2020 boundaries, native source OCHA ROSEA / South African Municipal Demarcation Board, CC BY 3.0 IGO.",
+  "raster_source": "ESA WorldCover 2020 v100 and 2021 v200, CC BY 4.0. \u00a9 ESA WorldCover project [year] / Contains modified Copernicus Sentinel data ([year]) processed by ESA WorldCover consortium.",
+  "derivations": [
+    {
+      "key": "cape_town_2021",
+      "parent_file": "raw/esa-worldcover/ESA_WorldCover_10m_2021_v200_S36E018_Map.tif",
+      "parent_sha256": "3949bc304d96da5596f0697a9d61cd62faf9d3ea218ee92176a5bd0eb4123bb5",
+      "window": {
+        "col_off": 3686,
+        "row_off": 5655,
+        "width": 8379,
+        "height": 10646
+      },
+      "crop": "derived/sa-raster/cape_town_2021.tif"
+    },
+    {
+      "key": "cape_town_2020",
+      "parent_file": "raw/esa-worldcover/ESA_WorldCover_10m_2020_v100_S36E018_Map.tif",
+      "parent_sha256": "1895ba2310e69e72e9927511fa9af2e10dc73806213d8dcddef4e9e89705c71c",
+      "window": {
+        "col_off": 3686,
+        "row_off": 5655,
+        "width": 8379,
+        "height": 10646
+      },
+      "crop": "derived/sa-raster/cape_town_2020.tif"
+    },
+    {
+      "key": "ethekwini_north_2021",
+      "parent_file": "raw/esa-worldcover/ESA_WorldCover_10m_2021_v200_S30E030_Map.tif",
+      "parent_sha256": "dc8ba0a97922560640137dd0a351cc231ce0160627d3c17001b11d99b373caff",
+      "window": {
+        "col_off": 6719,
+        "row_off": 30013,
+        "width": 7516,
+        "height": 5987
+      },
+      "crop": "derived/sa-raster/ethekwini_north_2021.tif"
+    }
+  ]
+}

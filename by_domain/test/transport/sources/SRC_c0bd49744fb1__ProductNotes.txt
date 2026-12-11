@@ -1,0 +1,58 @@
+WorldCover source notes
+
+Organiser-written factual documentation, not an ESA publication or a copy of the
+Product User Manual. These notes describe the supplied products and their native
+metadata; they are not an official interpretation endorsed by ESA.
+
+1. Product editions and spatial grid
+The supplied land-cover editions represent 2020 (v100) and 2021 (v200). A TIFF's
+creation timestamp records file production, rather than changing its reference
+year. Different classification algorithms were used for the two editions, so a
+change in map labels can reflect either the landscape or the method.
+
+Map tiles use WGS84 longitude/latitude, EPSG:4326. Full source tiles span three
+degrees in each direction. A tile's name identifies its southwest corner; S30E030
+spans 30E to 33E and 30S to 27S. The adjacent tile to its south is S33E030. Supplied
+rectangular crops can cover a smaller extent than the full source tile. The Map
+grid spacing is 1/12000 degree, approximately ten metres at the equator. Cell area
+in square metres varies with location. File transforms, bounds and the supplied
+municipality geometry determine the actual numerical scope.
+
+2. Classification values
+The native Map legend lists codes 10 Tree cover, 20 Shrubland, 30 Grassland,
+40 Cropland, 50 Built-up, 60 Bare/sparse vegetation, 70 Snow and ice,
+80 Permanent water bodies, 90 Herbaceous wetland, 95 Mangroves, and 100 Moss and
+lichen. Codes identify classes; they are not probabilities or individual-object
+counts. Nodata is separate from these mapped classes.
+
+Tree cover includes areas dominated by trees with cover of at least 10%; other
+surface classes can occur beneath the canopy. Shrubland and grassland describe
+natural woody shrubs and herbaceous vegetation respectively. Cropland describes
+annual cultivated crops; perennial woody crops can fall in the tree or shrub
+classes. Built-up includes buildings, roads and other constructed surfaces;
+urban parks and sports grounds are not part of that class. Bare/sparse vegetation
+has exposed soil or rock with no more than 10% vegetation. Snow and ice, permanent
+water, herbaceous wetland, mangroves, and moss/lichen are separate classes.
+
+3. Map and InputQuality
+The supplied rasters are categorical, single-band Map files. The distinct
+InputQuality product reports counts of Sentinel-1 and Sentinel-2 observations and
+the percentage of invalid Sentinel-2 observations discarded in processing. These
+describe input observations, rather than per-cell posterior class probabilities.
+No InputQuality files are supplied here.
+
+4. Sources, versions and attribution
+Primary product and licence information: https://esa-worldcover.org/en/data-access
+Technical fact verification: WorldCover Product User Manual v2.0, physical pages
+6 and 13-16, linked from the primary product page. The manual itself is not
+redistributed in this package. Class names and dates also appear in native TIFF
+tags. These notes paraphrase product facts; no manual illustrations are reused.
+
+WorldCover crops retain CC BY 4.0 and their embedded per-year attribution:
+Copyright ESA WorldCover project 2020/2021. Contains modified Copernicus Sentinel
+data (2020/2021) processed by ESA WorldCover consortium. Rectangular cropping is
+an organiser derivative; categorical values and alignment are unchanged.
+The boundary subset retains its separate CC BY 3.0 IGO attribution to OCHA ROSEA /
+South African Municipal Demarcation Board, distributed through geoBoundaries.
+Organiser-authored wording in these notes: CC BY 4.0; upstream data rights remain
+separate. Product citations are retained in Attribution.txt.
