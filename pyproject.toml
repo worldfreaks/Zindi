@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genie-cities-solver"
+version = "0.2.0"
+description = "Zindi GenAI for Good Challenge (Cities Edition): dynamic <=3B LLM QLoRA fine-tuning, evaluation, and submission pipeline."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.10",
+    "beautifulsoup4>=4.12",
+    "bitsandbytes>=0.48",
+    "datasets>=4.0",
+    "duckdb>=1.0",
+    "geopandas>=1.0",
+    "huggingface-hub>=1.0",
+    "laspy[lazrs]>=2.5",
+    "lxml>=5.0",
+    "numpy>=2.0",
+    "odfpy>=1.4",
+    "openpyxl>=3.1",
+    "pandas>=2.2",
+    "pdfplumber>=0.11",
+    "peft>=0.18",
+    "pillow>=10.0",
+    "pydantic>=2.7",
+    "pymupdf>=1.24",
+    "pypdf>=5.0",
+    "pyproj>=3.6",
+    "rapidocr-onnxruntime>=1.4",
+    "rasterio>=1.4",
+    "safetensors>=0.6",
+    "scikit-learn>=1.6",
+    "scipy>=1.13",
+    "sentence-transformers>=5.0",
+    "shapely>=2.0",
+    "torch>=2.7",
+    "transformers>=5.0",
+    "trl>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+genie-train = "genie_solver.training.pipeline_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

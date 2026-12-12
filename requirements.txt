@@ -1,0 +1,34 @@
+# Core data, parsing, OCR & geospatial utilities
+beautifulsoup4>=4.12
+duckdb>=1.0
+geopandas>=1.0
+laspy[lazrs]>=2.5
+lxml>=5.0
+numpy>=2.0
+odfpy>=1.4
+openpyxl>=3.1
+pandas>=2.2
+pdfplumber>=0.11
+pillow>=10.0
+pydantic>=2.7
+pymupdf>=1.24
+pypdf>=5.0
+pyproj>=3.6
+rapidocr-onnxruntime>=1.4
+rasterio>=1.4
+scipy>=1.13
+shapely>=2.0
+
+# PyTorch + Hugging Face LLM Fine-Tuning & Dense Retrieval stack
+# (For NVIDIA RTX 5060 Blackwell sm_120, install torch via --index-url https://download.pytorch.org/whl/cu128)
+torch>=2.7
+transformers>=5.0
+peft>=0.18
+trl>=1.0
+bitsandbytes>=0.48
+accelerate>=1.10
+datasets>=4.0
+huggingface-hub>=1.0
+safetensors>=0.6
+sentence-transformers>=5.0
+scikit-learn>=1.6

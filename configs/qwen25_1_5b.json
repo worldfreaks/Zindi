@@ -1,0 +1,45 @@
+{
+  "experiment_name": "exp1_qwen25_1_5b_qlora",
+  "model": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_name": "Qwen 2.5 1.5B Instruct",
+    "model_provider": "Qwen",
+    "model_parameter_count": 1543714304,
+    "max_parameter_limit": 3000000000,
+    "model_dtype": "bfloat16",
+    "max_sequence_length": 1536,
+    "quantization": {
+      "load_in_4bit": true,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_use_double_quant": true
+    },
+    "lora": {
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.08,
+      "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
+    }
+  },
+  "training": {
+    "num_train_epochs": 2.0,
+    "per_device_train_batch_size": 1,
+    "per_device_eval_batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 1.5e-4,
+    "lr_scheduler_type": "cosine",
+    "warmup_steps": 5,
+    "weight_decay": 0.01,
+    "optim": "paged_adamw_8bit",
+    "gradient_checkpointing": true,
+    "eval_steps": 10,
+    "save_steps": 10,
+    "logging_steps": 5,
+    "save_total_limit": 2,
+    "seed": 42
+  },
+  "retrieval": {
+    "embedding_model_id": "BAAI/bge-small-en-v1.5",
+    "use_dense_reranker": true
+  }
+}
